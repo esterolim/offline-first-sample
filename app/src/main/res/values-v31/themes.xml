@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Base application theme for API 31+.
+
+        Material 3 styling is handled programmatically in Compose (Theme.kt)
+        This theme file includes splash screen attributes available in API 31+
+    -->
+    <style name="Theme.OfflineFirst" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Status bar color (handled in Compose theme) -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+
+        <!-- Navigation bar color (edge-to-edge) -->
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+
+        <!-- Window background (before Compose loads) -->
+        <item name="android:windowBackground">@color/window_background</item>
+
+        <!-- Edge-to-edge settings -->
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+
+        <!-- Splash screen (Android 12+) -->
+        <item name="android:windowSplashScreenBackground">@color/splash_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_background_launcher</item>
+        <item name="android:windowSplashScreenAnimationDuration">1000</item>
+    </style>
+</resources>

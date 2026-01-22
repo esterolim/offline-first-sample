@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        MINIMAL COLOR DEFINITIONS
+
+        Most colors are defined in Kotlin (Color.kt) for type safety.
+        These are ONLY for system resources that require XML.
+    -->
+
+    <!-- Window background (shown before Compose loads) -->
+    <color name="window_background">#FFFBFE</color>
+
+    <!-- Splash screen background (Android 12+) -->
+    <color name="splash_background">#FFFFFF</color>
+</resources>

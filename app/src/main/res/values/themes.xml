@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--
+        Base application theme.
+
+        Material 3 styling is handled programmatically in Compose (Theme.kt)
+        This theme file only sets system-level appearance attributes.
+    -->
+    <style name="Theme.OfflineFirst" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Status bar color (handled in Compose theme) -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+
+        <!-- Navigation bar color (edge-to-edge) -->
+        <item name="android:navigationBarColor" tools:targetApi="29">@android:color/transparent</item>
+
+        <!-- Window background (before Compose loads) -->
+        <item name="android:windowBackground">@color/window_background</item>
+
+        <!-- Edge-to-edge settings -->
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+
+        <!-- Splash screen attributes are in values-v31/themes.xml for API 31+ -->
+    </style>
+</resources>

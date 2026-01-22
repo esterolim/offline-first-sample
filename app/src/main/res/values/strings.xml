@@ -1,0 +1,44 @@
+<resources>
+    <!-- ============================================ -->
+    <!-- APP INFO -->
+    <!-- ============================================ -->
+    <string name="app_name">Offline-First Sample</string>
+
+    <!-- ============================================ -->
+    <!-- TRANSACTIONS SCREEN -->
+    <!-- ============================================ -->
+    <string name="transactions_title">Transactions</string>
+    <string name="transactions_empty_title">No transactions yet</string>
+    <string name="transactions_empty_description">Pull down to sync with server</string>
+    <string name="transactions_sync_error">Couldn\'t sync. Showing cached data.</string>
+    <string name="transactions_retry">Retry</string>
+
+    <!-- ============================================ -->
+    <!-- TRANSACTION ITEM -->
+    <!-- ============================================ -->
+    <string name="transaction_pending">Pending</string>
+    <string name="transaction_sync_failed">Sync failed</string>
+    <string name="transaction_tap_to_retry">Tap to retry</string>
+
+    <!-- ============================================ -->
+    <!-- SYNC STATES -->
+    <!-- ============================================ -->
+    <string name="sync_in_progress">Syncing…</string>
+    <string name="sync_success">Synced successfully</string>
+    <string name="sync_failed">Sync failed</string>
+    <string name="sync_no_internet">No internet connection</string>
+
+    <!-- ============================================ -->
+    <!-- ACCESSIBILITY (Screen readers) -->
+    <!-- ============================================ -->
+    <string name="cd_refresh">Refresh transactions</string>
+    <string name="cd_transaction_icon">Transaction category icon</string>
+    <string name="cd_sync_indicator">Sync status indicator</string>
+
+    <!-- ============================================ -->
+    <!-- ERRORS -->
+    <!-- ============================================ -->
+    <string name="error_generic">Something went wrong</string>
+    <string name="error_network">Network error. Check your connection.</string>
+    <string name="error_database">Database error. Try restarting the app.</string>
+</resources>
