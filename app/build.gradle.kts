@@ -7,11 +7,11 @@ plugins {
 }
 
 android {
-    namespace = "com.nubank.offlinefirst"
+    namespace = "com.example.offlinefirstsample"
     compileSdk = libs.versions.compileSdk.get().toInt()
 
     defaultConfig {
-        applicationId = "com.nubank.offlinefirst"
+        applicationId = "com.example.offlinefirstsample"
         minSdk = libs.versions.minSdk.get().toInt()
         targetSdk = libs.versions.targetSdk.get().toInt()
         versionCode = 1
@@ -22,12 +22,6 @@ android {
         vectorDrawables {
             useSupportLibrary = true
         }
-
-        // Room schema export (for migration testing)
-        ksp {
-            arg("room.schemaLocation", "$projectDir/schemas")
-            arg("room.incremental", "true")
-        }
     }
 
     buildTypes {
@@ -35,6 +29,7 @@ android {
             isDebuggable = true
             applicationIdSuffix = ".debug"
             versionNameSuffix = "-DEBUG"
+            buildConfigField("String", "API_BASE_URL", "\"https://api-dev.offlinefirst.com/\"")
         }
 
         release {
@@ -47,6 +42,7 @@ android {
 
             // Baseline profiles for better performance
             isProfileable = true
+            buildConfigField("String", "API_BASE_URL", "\"https://api.offlinefirst.com/\"")
         }
     }
 
